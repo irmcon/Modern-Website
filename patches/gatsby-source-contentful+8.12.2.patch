@@ -1,0 +1,13 @@
+diff --git a/node_modules/gatsby-source-contentful/download-contentful-assets.js b/node_modules/gatsby-source-contentful/download-contentful-assets.js
+index 7c571a1..fa6c337 100644
+--- a/node_modules/gatsby-source-contentful/download-contentful-assets.js
++++ b/node_modules/gatsby-source-contentful/download-contentful-assets.js
+@@ -80,7 +80,7 @@ async function downloadContentfulAssets(gatsbyFunctions) {
+     // If we don't have cached data, download the file
+     if (!fileNodeID) {
+       const fileNode = await (0, _gatsbySourceFilesystem.createRemoteFileNode)({
+-        url,
++        url: url.replace('https:https://', 'https://'),
+         cache,
+         createNode,
+         createNodeId
